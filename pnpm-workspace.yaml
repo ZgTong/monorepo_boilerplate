@@ -1,10 +1,10 @@
 packages:
     - 'packages/**'
 catalog:
-    '@types/node': ^26.6.6
+    '@types/node': ^26.6.11
     eslint: ^9.39.5
     typescript: ~6.0.3
-    vitest: ^5.1.0
+    vitest: ^5.1.2
 # Dependency install scripts run arbitrary code, so each one is an explicit decision.
 # Allow only what must compile or download to work; deny optional native speed-ups.
 allowBuilds:
